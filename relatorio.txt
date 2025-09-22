@@ -1,2 +1,5 @@
 O Gerenciamento de Configuração de Software (SCM) é a prática de controlar e rastrear alterações 
 em todos os itens de um sistema de software ao longo do seu ciclo de vida para manter a integridade e reduzir erros.
+
+As vantagens de usar Git e GitHub incluem: 
+Organização e histórico de alterações. Segurança para reverter erros. Trabalho colaborativo em tempo real.
