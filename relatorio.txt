@@ -1,2 +1,2 @@
 O Gerenciamento de Configuração de Software (SCM) é a prática de controlar e rastrear alterações 
-em todos os itens de um sistema de software ao longo do seu ciclo de vida para manter a integridade e reduzir erros
+em todos os itens de um sistema de software ao longo do seu ciclo de vida para manter a integridade e reduzir erros.
